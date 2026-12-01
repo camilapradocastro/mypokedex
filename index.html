@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha Pokédex</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Título e busca -->
+    <h1>Minha Pokédex</h1>
+
+    <p>Encontre seu Pokémon favorito!</p>
+
+    <div class="busca">
+
+        <input
+            type="text"
+            id="nomePokemon"
+            placeholder="Digite o nome do Pokémon..."
+        >
+
+        <button id="buscarPokemon">
+            Buscar Pokémon
+        </button>
+
+        <button id="limparPokemon">
+            Limpar
+        </button>
+
+    </div>
+
+    <div id="resultadoPokemon"></div>
+
+
+<!-- Comparador de Pokémon -->
+<section id="comparadorPokemon">
+
+    <h2>⚔️ Comparador de Pokémon</h2>
+
+    <p>Escolha dois Pokémon para comparar!</p>
+
+    <div class="busca-comparador">
+
+        <input
+            type="text"
+            id="pokemon1"
+            placeholder="Primeiro Pokémon..."
+        >
+
+        <input
+            type="text"
+            id="pokemon2"
+            placeholder="Segundo Pokémon..."
+        >
+
+        <button id="compararPokemon">
+            Comparar
+        </button>
+        
+<button id="limparComparacao">
+    Limpar comparação
+</button>
+    </div>
+
+    <div id="resultadoComparacao"></div>
+
+</section>
+
+    <!-- Meus favoritos -->
+    <h2 class="tituloColecao">⭐ Meus Favoritos</h2>
+
+    <div id="listaFavoritos" class="lista-pokemon"></div>
+
+
+    <!-- Coleção geral -->
+    <p class="tituloColecao">📚 Todos os Pokémon</p>
+
+    <h2 class="tituloColecao">Minha coleção Pokémon</h2>
+
+    <p id="contadorPokemon">Pokémon carregados: 0</p>
+
+
+    <!-- Filtro por tipo -->
+    <div class="filtros-pokemon">
+
+        <label for="filtroTipo">Filtrar por tipo:</label>
+
+        <select id="filtroTipo">
+
+            <option value="todos">Todos os tipos</option>
+            <option value="normal">Normal</option>
+            <option value="fire">Fogo</option>
+            <option value="water">Água</option>
+            <option value="grass">Grama</option>
+            <option value="electric">Elétrico</option>
+            <option value="ice">Gelo</option>
+            <option value="fighting">Lutador</option>
+            <option value="poison">Veneno</option>
+            <option value="ground">Terrestre</option>
+            <option value="flying">Voador</option>
+            <option value="psychic">Psíquico</option>
+            <option value="bug">Inseto</option>
+            <option value="rock">Pedra</option>
+            <option value="ghost">Fantasma</option>
+            <option value="dragon">Dragão</option>
+            <option value="dark">Sombrio</option>
+            <option value="steel">Aço</option>
+            <option value="fairy">Fada</option>
+
+        </select>
+
+    </div>
+
+
+    <!-- Lista de Pokémon -->
+    <div id="listaPokemon" class="lista-pokemon"></div>
+
+
+    <!-- Botão carregar mais -->
+    <button id="carregarMais">
+        Carregar mais Pokémon
+    </button>
+
+
+    <!-- Janela de detalhes do Pokémon -->
+    <div id="modalPokemon" class="modal-pokemon">
+
+        <div class="conteudo-modal">
+
+            <button id="fecharModal" class="fechar-modal">
+                ×
+            </button>
+
+            <div id="detalhesPokemon"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Arquivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
